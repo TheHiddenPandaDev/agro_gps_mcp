@@ -2,6 +2,8 @@
 
 <!-- mcp-name: eu.agrogps/agro-gps -->
 
+[![TheHiddenPandaDev/agro_gps_mcp MCP server](https://glama.ai/mcp/servers/TheHiddenPandaDev/agro_gps_mcp/badges/card.svg)](https://glama.ai/mcp/servers/TheHiddenPandaDev/agro_gps_mcp)
+
 MCP server for [Agro GPS](https://agrogps.eu), the digital field notebook.
 
 - **Free, no key:** search and check plant protection products (pesticides, fungicides, herbicides) in the official
