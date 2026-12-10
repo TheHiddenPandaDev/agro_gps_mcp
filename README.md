@@ -3,6 +3,7 @@
 <!-- mcp-name: eu.agrogps/agro-gps -->
 
 [![TheHiddenPandaDev/agro_gps_mcp MCP server](https://glama.ai/mcp/servers/TheHiddenPandaDev/agro_gps_mcp/badges/card.svg)](https://glama.ai/mcp/servers/TheHiddenPandaDev/agro_gps_mcp)
+[![Agro GPS MCP on AI Agents Listing](https://aiagentslisting.com/agro-gps-mcp/badge.svg?claim=49584416ba47843c4b596e243f746e9a)](https://aiagentslisting.com/mcp/agro-gps-mcp)
 
 MCP server for [Agro GPS](https://agrogps.eu), the digital field notebook.
 
