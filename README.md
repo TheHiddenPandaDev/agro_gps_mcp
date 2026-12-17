@@ -1,4 +1,6 @@
 # Agro GPS MCP
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-thehiddenpandadev-agro-gps-mcp-6e982e02/badge.svg)](https://www.tensorblock.co/mcp/servers/github-thehiddenpandadev-agro-gps-mcp-6e982e02)
+
 
 <!-- mcp-name: eu.agrogps/agro-gps -->
 
